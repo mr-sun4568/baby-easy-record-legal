@@ -83,6 +83,59 @@
       main { border-radius: 10px; }
       nav a { flex: 1 1 auto; text-align: center; }
     }
+    html, body {
+      overflow-x: hidden;
+      scrollbar-width: none;
+    }
+    *::-webkit-scrollbar {
+      width: 0;
+      height: 0;
+      display: none;
+    }
+    body {
+      font-size: 16px;
+      line-height: 1.74;
+      background: transparent;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+    .page {
+      width: 100%;
+      max-width: 720px;
+      padding: 12px 18px 34px;
+    }
+    header,
+    footer {
+      display: none;
+    }
+    main {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0;
+    }
+    h1 {
+      margin: 2px 0 14px;
+      font-size: 24px;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin-top: 26px;
+      padding-top: 20px;
+      font-size: 20px;
+      border-top: 1px solid rgba(234, 223, 206, 0.86);
+    }
+    h3 {
+      margin-top: 18px;
+      font-size: 17px;
+    }
+    p {
+      margin: 0.68em 0;
+    }
+    ul {
+      margin-left: 1.15em;
+    }
   </style>
 </head>
 <body>

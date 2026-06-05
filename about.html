@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于宝贝轻松记</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fffaf3;
+      --paper: #ffffff;
+      --text: #332a22;
+      --muted: #766a5f;
+      --line: #eadfce;
+      --accent: #4f7f67;
+      --accent-soft: #edf6ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.72;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .page {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 48px;
+    }
+    header {
+      padding: 10px 0 18px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--accent-soft);
+      border: 1px solid #d6e8d9;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 14px;
+    }
+    main {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: clamp(22px, 4vw, 42px);
+      box-shadow: 0 12px 28px rgba(80, 62, 36, 0.06);
+    }
+    h1, h2 {
+      line-height: 1.35;
+      margin: 1.6em 0 0.55em;
+      color: #2b241e;
+    }
+    h1 { margin-top: 0; font-size: clamp(28px, 4vw, 38px); }
+    h2 { font-size: 22px; border-top: 1px solid var(--line); padding-top: 22px; }
+    p { margin: 0.72em 0; }
+    footer {
+      color: var(--muted);
+      font-size: 13px;
+      padding: 18px 2px 0;
+      text-align: center;
+    }
+    @media (max-width: 560px) {
+      .page { width: min(100% - 20px, 920px); padding-top: 16px; }
+      main { border-radius: 10px; }
+      nav a { flex: 1 1 auto; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">宝贝轻松记</div>
+      <nav aria-label="法律文档导航">
+        <a href="privacy-policy.html">隐私政策</a>
+        <a href="user-agreement.html">用户协议</a>
+        <a href="about.html">关于应用</a>
+      </nav>
+    </header>
+    <main>
+      <h1>关于宝贝轻松记</h1>
+      <p>最后更新：2026-06-05</p>
+
+      <h2>应用信息</h2>
+      <p>应用名称：宝贝轻松记</p>
+      <p>应用包名：com.babyeasyrecord</p>
+      <p>平台：Android</p>
+      <p>开发者：宝贝轻松记开发者</p>
+      <p>联系邮箱：babyeasyrecord@outlook.com</p>
+
+      <h2>应用简介</h2>
+      <p>宝贝轻松记是一款宝宝日常照护记录工具，帮助监护人记录宝宝的喂奶、排便、辅食、补剂、身高体重等日常信息，并通过首页概览、最近记录和历史记录回顾照护情况。</p>
+      <p>本应用支持手动记录，也支持在用户主动授权后使用语音识别辅助生成照护记录。</p>
+
+      <h2>重要说明</h2>
+      <p>宝贝轻松记不是医疗产品，不提供医疗诊断、治疗建议、用药建议或健康判断。应用中的记录和概览仅供家庭照护参考。</p>
+      <p>如果宝宝出现异常症状、疾病风险或紧急情况，请及时咨询医生或寻求专业医疗帮助。</p>
+
+      <h2>隐私与协议</h2>
+      <p>隐私政策：privacy-policy.html</p>
+      <p>用户协议：user-agreement.html</p>
+      <p>你也可以在应用内“我的 - 隐私与关于”区域查看相关内容。</p>
+
+      <h2>数据与第三方服务</h2>
+      <p>本应用以本机存储为主，宝宝资料、照护记录和头像保存在你的设备中。</p>
+      <p>当你主动使用语音记录功能时，本应用会通过腾讯云语音识别（ASR）服务将本次录音转换为文字。</p>
+      <p>本应用不提供账号注册登录，未接入广告 SDK、第三方统计 SDK、第三方登录 SDK、支付 SDK 或社交分享 SDK。</p>
+
+      <h2>反馈与支持</h2>
+      <p>如果你在使用中遇到问题，或希望反馈建议，可以通过以下邮箱联系：</p>
+      <p>babyeasyrecord@outlook.com</p>
+    </main>
+    <footer>&copy; 宝贝轻松记开发者</footer>
+  </div>
+</body>
+</html>
